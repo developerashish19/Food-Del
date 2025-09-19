@@ -1,0 +1,99 @@
+/* Navbar container */
+.navbar {
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.navbar .logo {
+  width: 140px;
+  cursor: pointer;
+}
+
+/* Menu */
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #49557e;
+}
+
+.navbar-menu li {
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.navbar-menu li:hover,
+.navbar-menu li.active {
+  color: #ff5a5f;
+}
+
+/* Right section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Icons */
+.navbar-icon {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.navbar-icon:hover {
+  transform: scale(1.1);
+}
+
+.navbar-icon img {
+  width: 22px;
+}
+
+/* Basket dot */
+.basket .dot {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 10px;
+  height: 10px;
+  background: #ff5a5f;
+  border-radius: 50%;
+}
+
+/* Button */
+.btn-signin {
+  padding: 8px 18px;
+  background: #ff5a5f;
+  border: none;
+  border-radius: 20px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.btn-signin:hover {
+  background: #e0484c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-menu {
+    display: none;
+  }
+
+  .navbar {
+    padding: 12px 20px;
+  }
+}
